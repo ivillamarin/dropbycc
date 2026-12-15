@@ -98,32 +98,38 @@ export function HeroDepthSection() {
         style={{ transform: "translate3d(0,0,0)" }}
         className="relative w-full h-full flex flex-col justify-between will-change-transform origin-center"
       >
-        {/* PLANE 1 (z-0): Studio Cyclorama Radial Background */}
+        {/* PLANE 1 (z-0): Studio Background (Mobile: hero-mobile.jpeg | Desktop: Cyclorama Gradient) */}
+        <img
+          src="/images/hero-mobile.jpeg"
+          alt=""
+          aria-hidden="true"
+          className="md:hidden absolute inset-0 z-0 w-full h-full object-cover object-bottom pointer-events-none select-none"
+        />
         <div
           aria-hidden="true"
-          className="absolute inset-0 z-0 pointer-events-none"
+          className="hidden md:block absolute inset-0 z-0 pointer-events-none"
           style={{
             background:
               "radial-gradient(ellipse 85% 75% at 50% 38%, #F7F6F2 0%, #EEEDE8 56%, #E5E3DC 100%)",
           }}
         />
 
-        {/* Subtle architectural cyclorama floor line */}
+        {/* Subtle architectural cyclorama floor line (Desktop) */}
         <div
           aria-hidden="true"
-          className="absolute inset-x-0 bottom-[11%] md:bottom-[14%] h-px bg-gradient-to-r from-transparent via-[#DCDAD3] to-transparent z-0 pointer-events-none"
+          className="hidden md:block absolute inset-x-0 bottom-[14%] h-px bg-gradient-to-r from-transparent via-[#DCDAD3] to-transparent z-0 pointer-events-none"
         />
 
         {/* PLANE 2 (z-10): Monumental Typography Behind the Models */}
-        <div className="relative z-10 w-full max-w-[1440px] mx-auto px-4 sm:px-6 pt-24 sm:pt-26 md:pt-24 lg:pt-26 flex flex-col items-center">
+        <div className="relative z-10 w-full max-w-[1440px] mx-auto px-4 sm:px-6 pt-20 sm:pt-24 md:pt-24 lg:pt-26 flex flex-col items-center">
           <p
             ref={eyebrowRef}
-            className="font-mono text-[10px] sm:text-[11px] tracking-[0.2em] uppercase text-[#5A5955] text-center mb-4 sm:mb-5"
+            className="font-mono text-[10px] sm:text-[11px] tracking-[0.2em] uppercase text-[#5A5955] text-center mb-3 sm:mb-5"
           >
             DIRECCIÓN DIGITAL &amp; E-COMMERCE PARA INDUMENTARIA
           </p>
 
-          <h1 className="w-full font-sans font-extrabold text-[clamp(2.8rem,9.2vw,8.5rem)] text-[#090909] uppercase tracking-[-0.04em] leading-[0.88] text-center select-none">
+          <h1 className="w-full font-sans font-extrabold text-[clamp(3.15rem,13vw,8.5rem)] md:text-[clamp(2.8rem,9.2vw,8.5rem)] text-[#090909] uppercase tracking-[-0.04em] leading-[0.86] md:leading-[0.88] text-center select-none">
             <span className="block overflow-hidden pb-[0.06em]">
               <span ref={titleLine1Ref} className="block will-change-transform">
                 CADA MARCA
@@ -137,8 +143,15 @@ export function HeroDepthSection() {
           </h1>
         </div>
 
-        {/* PLANE 3 (z-20): PNG Cutout of the 5 Models in Foreground */}
-        <div className="pointer-events-none absolute bottom-0 left-1/2 -translate-x-1/2 z-20 w-[155vw] max-w-none md:w-[min(104vw,1280px)] flex flex-col items-center justify-end">
+        {/* PLANE 3 (z-20): Foreground PNG Cutout (Mobile: hero-mobile-png.png locked 1:1 with hero-mobile.jpeg) */}
+        <img
+          src="/images/hero-mobile-png.png"
+          alt="Cinco modelos representando distintos universos de marcas de indumentaria: streetwear, outerwear técnico, editorial mujer, running performance y sastrería contemporánea"
+          className="md:hidden pointer-events-none absolute inset-0 z-20 w-full h-full object-cover object-bottom select-none"
+        />
+
+        {/* PLANE 3 (z-20): Desktop PNG Cutout of the 5 Models in Foreground */}
+        <div className="hidden md:flex pointer-events-none absolute bottom-0 left-1/2 -translate-x-1/2 z-20 w-[min(104vw,1280px)] flex-col items-center justify-end">
           {/* Ground Contact Shadow */}
           <div
             aria-hidden="true"

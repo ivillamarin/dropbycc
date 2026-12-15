@@ -97,7 +97,7 @@ export const BRAND_ARCHETYPES: BrandArchetype[] = [
       "DORSAL INTERACTIVO PRE-DROP",
       "MODO PRE-DROP + DROP ACTIVO",
     ],
-    liveUrl: "https://kineta-43fmt5we8-ivans-projects-fb771e99.vercel.app/",
+    liveUrl: "https://kineta-kappa.vercel.app/",
   },
 ];
 
@@ -105,5 +105,5 @@ export const STUDIO_CONTACT = {
   /** Número de WhatsApp en formato internacional sin + ni espacios */
   whatsappNumber: "5492345662470",
   instagramUrl: "https://instagram.com/clickandcraft.ar",
-  email: "hola@clickandcraft.com.ar",
+  email: "clickandcraft.st@gmail.com",
 } as const;
